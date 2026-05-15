@@ -1,0 +1,8 @@
+{
+  "message_id": "string",
+  "timestamp": "ISO8601",
+  "sender_email": "string",
+  "company_name": "string",
+  "message_body": "string",
+  "channel": "email | chat | form"
+}

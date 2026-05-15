@@ -1,0 +1,21 @@
+{
+  "message_id": "string",
+  "timestamp": "ISO8601",
+  "classification": {
+    "category": "billing | engineering | product | security | general",
+    "priority": "low | medium | high | critical",
+    "confidence": 0.0
+  },
+  "enrichment": {
+    "summary": "string",
+    "entities": [],
+    "urgency_indicators": [],
+    "affected_users": "number"
+    },
+  "routing": {
+    "queue": "billing | engineering | product | security | escalation",
+    "escalated": "boolean",
+    "escalation_reason": "string | null"
+  },
+  "human_summary": "string"
+}
